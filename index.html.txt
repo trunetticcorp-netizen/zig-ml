@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Oferta Especial por Tempo Limitado</title>
+
+  <!-- SEO BÁSICO -->
+  <meta name="description" content="Confira esta oferta especial por tempo limitado. Clique e veja os detalhes agora.">
+
+  <!-- FACEBOOK / GOOGLE FRIENDLY -->
+  <meta name="robots" content="index, follow">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 20px;
+      background: #ffffff;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 15px;
+      color: #111;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .cta {
+      display: block;
+      margin: 30px 0;
+      padding: 18px;
+      text-align: center;
+      background: #27ae60;
+      color: #fff;
+      font-size: 18px;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    .cta:hover {
+      background: #219150;
+    }
+
+    .footer {
+      font-size: 12px;
+      color: #777;
+      margin-top: 30px;
+      text-align: center;
+    }
+
+    .footer a {
+      color: #777;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>🔥 Oferta Especial Disponível Agora</h1>
+
+    <p>
+      Descubra por que esse produto está entre os mais procurados do momento.
+      Estoque limitado e condições especiais por tempo restrito.
+    </p>
+
+    <p>
+      Clique no botão abaixo para conferir todos os detalhes, avaliações e preço atualizado.
+    </p>
+
+    <!-- LINK OFICIAL DO MERCADO LIVRE -->
+    <a class="cta" href="COLE_AQUI_SEU_LINK_DO_MERCADO_LIVRE" target="_blank" rel="noopener">
+      VER OFERTA AGORA
+    </a>
+
+    <div class="footer">
+      <p>
+        Este site não é afiliado ao Mercado Livre.  
+        As informações são de responsabilidade do anunciante.
+      </p>
+
+      <p>
+        <a href="/politica-de-privacidade.html">Política de Privacidade</a> |
+        <a href="/termos-de-uso.html">Termos de Uso</a>
+      </p>
+    </div>
+
+  </div>
+
+</body>
+</html>
